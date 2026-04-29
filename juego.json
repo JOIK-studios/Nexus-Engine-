@@ -1,0 +1,34 @@
+[
+  {
+    "_comment": "Este es un comentario para que no se confundan mas adelante :p",
+
+    "_comment": "aqui usando 'id' para nombrar y identificar una escena/ruta",
+
+    "id": "entrada_sistema",
+
+    "_comment": "aqui usamos 'sprite' para buscar el sprite para la escena el cual se ubica en la carpeta de sprite/",
+
+    "sprite": "terminal_vacia.txt",
+
+    "_comment": "aqui usamos 'personaje para el nombre de quien ejecute el texto y en el juego se vera algo como: Sistema: hola'",
+    "personaje": "Sistema",
+    
+    "_comment": "'tono' se usa pars generar efectos de sonido o un sountrack rapido en este ejemplo es un sonido de inicio de seccion",
+
+    "tono":{
+      "tipo": "tri",
+      "frec": [440, 523, 659, 880],
+      "dur": 0.06,
+      "vol": 0.8
+    },
+
+    "_comment": "'texto' es lo que dira el 'personaje' en su caja de texto",
+
+    "texto": "Analizando equipo... Conexion con entidad01.",
+
+    "_comment": "por ultimo opciones, aqui es donde se mostrara las opciones que el jugador podra elejir y de hay dependiendo de la opcion sera una nueva escena, en caso de morir o perder luego de siguiente: ponee game over",
+    "opciones":[{"texto": "continuar", "siguiente": "rutaoi"}]
+
+  }
+
+]
